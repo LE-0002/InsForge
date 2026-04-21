@@ -1,4 +1,4 @@
-# ============================================================
+# =============================================================
 # Stage 1: package-prep — strip version from root package.json
 # ============================================================
 # Separate stage so that COPY --from uses content-based caching.
